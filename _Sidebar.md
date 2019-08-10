@@ -1,0 +1,1 @@
+Happy hackintoshing - www.firstplato.com
