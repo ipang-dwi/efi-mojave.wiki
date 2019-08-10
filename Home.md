@@ -9,7 +9,7 @@ Welcome to the efi-mojave wiki! Craft a perfect Hackintosh for daily used.
 Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba menginstall Mac OS Mojave 10.14.6 pada PC/Laptop non Apple. Bisa juga diterapkan pada versi sebelum, maupun sesudahnya, semua langkah-langkahnya sama. Hanya perlu penyesuaian kextnya saja.
 
 **Pra Install**
-* Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://github.com/ipang-dwi/efi-high-sierra/wiki/Minimum-Requirements). Pada repo ini, dipergunakan media laptop Asus X45C.
+* Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://support.apple.com/kb/SP777?locale=en_US). Pada repo ini, dipergunakan media laptop Asus X45C.
 * Download installer MacOS yang sudah include clover bootloader di [sini](https://mirrors.dtops.cc/iso/MacOS/daliansky_macos/). Dan buat bootable USB dengan flashdisk minimal 8GB, dengan menggunakan [Transmac](https://www.acutesystems.com/scrtm.htm). Caranya baca [di sini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Cara-create-bootable-installer-MacOS-dengan-Transmac).
 * Replace isi dari partisi EFI dengan file release EFI dari repo ini.
 * Buat file config untuk Clover dengan [cara ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Membuat-file-config.plist-untuk-Clover).
