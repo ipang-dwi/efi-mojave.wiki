@@ -1,6 +1,6 @@
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
 
-Welcome to the efi-high-sierra wiki! Craft a perfect Hackintosh for daily used.
+Welcome to the efi-mojave wiki! Craft a perfect Hackintosh for daily used.
 
 ![My Asus X45C Hackintosh](https://raw.githubusercontent.com/ipang-dwi/efi-mojave/master/img/1.png)
 
