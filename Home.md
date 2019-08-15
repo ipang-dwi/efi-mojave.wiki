@@ -37,6 +37,8 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Untuk mengakses dan transfer data ke perangkat Android di MacOS, [lakukan ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/File-transfer-Android-di-MacOS).
 * Terbiasa memakai Windows atau Linux, <a href="https://github.com/ipang-dwi/efi-high-sierra/wiki/Nyamankan-diri-di-MacOS" target="blank">lakukan ini</a> agar kalian nyaman di MacOS.
 * List of graphics cards that support Mojave - [link](https://www.tonymacx86.com/threads/list-of-graphics-cards-that-support-mojave.269973/)
+
+
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
 
 > Happy Hackintoshing... :)
